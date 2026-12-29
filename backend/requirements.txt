@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+passlib[bcrypt]
+pwdlib[argon2]
+email-validator
+PyJWT
+pillow

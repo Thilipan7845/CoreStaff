@@ -1,0 +1,36 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Uploaded user/company media & training files (local runtime data)
+backend/uploads/
+
+# Backups, archives & database dumps
+*.zip
+*.tar.gz
+*.sql
+*.sql.gz
+*.bak
+*.broken*

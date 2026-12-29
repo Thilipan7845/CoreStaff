@@ -1,4 +1,4 @@
-# Third-Party Software & Asset Notices
+﻿# Third-Party Software & Asset Notices
 
 CoreStaff incorporates third-party open-source packages and web fonts. Each third-party component remains governed by its respective licence.
 
@@ -30,7 +30,7 @@ CoreStaff incorporates third-party open-source packages and web fonts. Each thir
 | `@types/react` | `19.3.3` | MIT |
 | `@types/react-dom` | `19.3.0` | MIT |
 | `@vitejs/plugin-react` | `6.3.1` | MIT |
-| `axios` | `1.21.1` | MIT |
+| `axios` | `1.23.0` | MIT |
 | `lucide-react` | `1.86.0` | ISC |
 | `oxlint` | `1.96.0` | MIT |
 | `react` | `19.3.1` | MIT |

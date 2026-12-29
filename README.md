@@ -160,6 +160,6 @@ Local development defaults are **not** sufficient for public production or high-
 
 ## 11. Proprietary Ownership & Licensing
 
-Copyright (c) 2026 CoreStaff Project Authors / Copyright Holder. All rights reserved.
+Copyright (c) 2026 Thilipan VS. All rights reserved.
 
-This project is **proprietary software** and is **not** licensed under an open-source licence. See [LICENSE](LICENSE) for current draft terms and restrictions (pending final owner/legal review).
+This project is **proprietary software** and is **not** licensed under an open-source licence. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for current draft terms and third-party notices (pending final owner/legal review).

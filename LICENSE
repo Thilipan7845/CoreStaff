@@ -1,49 +1,88 @@
-STATUS: DRAFT — OWNER AND LEGAL REVIEW REQUIRED
+# CoreStaff Employee Management System — Proprietary Licence
 
-This file is a proposed proprietary licence notice prepared from
-docs/PROPRIETARY_LICENSE_DRAFT.md. It has NOT been reviewed by legal counsel
-and must be reviewed and approved by the Copyright Holder (and legal counsel
-where appropriate) before relying on it for commercial enforcement.
+**STATUS: DRAFT — OWNER APPROVAL AND LEGAL REVIEW REQUIRED**
 
-================================================================================
-CoreStaff Employee Management System — Proprietary Licence Notice (Draft)
-================================================================================
+Copyright (c) 2026 **Thilipan VS**. All rights reserved.
 
-Copyright (c) 2026 CoreStaff Project Authors / Copyright Holder.
-All rights reserved.
+This licence is a preliminary proprietary software licence. It has not been reviewed by qualified legal counsel. It must be reviewed and approved by the Copyright Holder before being treated as the final licence for commercial distribution.
 
-1. No Open-Source Licence Grant
-   This repository and all original source code, documentation, database
-   schemas, UI designs, and original brand assets (the "Software") are
-   proprietary. No open-source licence (including, without limitation, MIT,
-   Apache-2.0, BSD, GPL, or AGPL) is granted.
+## 1. Definitions
 
-2. Ownership
-   All title, copyright, and intellectual property rights in and to the
-   Software remain exclusively with the CoreStaff Copyright Holder. No rights
-   are transferred or implied except by separate written agreement signed by
-   the Copyright Holder.
+"Software" means the original software and materials contained in this repository that are owned by the Copyright Holder, including source code, documentation, database schemas, UI designs, original visual assets and associated project materials.
 
-3. Restrictions Without Prior Written Permission
-   Unless expressly authorized in writing by the Copyright Holder, you may NOT:
-   - Copy, reproduce, or mirror the Software for commercial or organizational use;
-   - Modify, adapt, translate, or create derivative works based on the Software;
-   - Redistribute, sublicense, sell, rent, lease, or publish the Software;
-   - Deploy or operate the Software as a SaaS, hosted service, or internal
-     enterprise system.
+"Copyright Holder" means **Thilipan VS**, subject to applicable ownership rights and third-party intellectual property rights.
 
-4. Permitted Viewing Only (If Repository Is Publicly Visible)
-   Public visibility on a code-hosting platform grants read-only viewing access
-   solely for personal inspection, academic evaluation, or portfolio review.
-   It does NOT grant permission to reuse, redistribute, or commercialize the
-   Software. Public repository visibility does not technically prevent users
-   from viewing or cloning repository contents.
+## 2. Proprietary Ownership
 
-5. Third-Party Components
-   Third-party libraries and fonts used by the Software remain governed by
-   their respective licences as documented in THIRD_PARTY_NOTICES.md.
+The Software is proprietary and is not released under an open-source licence.
 
-6. Disclaimer of Warranty
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+All copyright and intellectual property rights in the original Software remain with the Copyright Holder, to the extent those rights are legally owned by the Copyright Holder.
+
+Nothing in this repository transfers ownership or grants an implied licence to use, modify, distribute or commercially exploit the Software, except where expressly permitted in writing by the Copyright Holder.
+
+## 3. No Open-Source Licence Grant
+
+No licence is granted under MIT, Apache-2.0, BSD, GPL, AGPL or any other open-source licence for the original proprietary Software.
+
+Access to this repository does not constitute permission to reuse, modify, distribute or commercially exploit the Software.
+
+## 4. Restrictions on Use
+
+Unless the Copyright Holder has provided prior written permission, you may not:
+
+- Copy, reproduce or mirror the Software for independent reuse.
+- Modify, adapt, translate or create derivative works from the proprietary Software.
+- Redistribute, sublicense, sell, rent, lease or commercially distribute the Software.
+- Deploy or operate the Software as an internal enterprise system, hosted service or SaaS product.
+- Remove or alter copyright notices or proprietary ownership notices.
+- Represent the Software or its original materials as your own work.
+
+Any permission granted must be documented in a separate written agreement.
+
+## 5. Public Repository Access
+
+If the Copyright Holder makes this repository publicly accessible through GitHub or another code-hosting platform, access is provided for inspection, academic evaluation and portfolio review.
+
+Public visibility does not grant permission to reuse, modify, redistribute, deploy or commercialize the proprietary Software.
+
+Access and platform-specific actions remain subject to the applicable hosting platform's terms and technical capabilities.
+
+**Important:** Public repositories can be viewed and cloned. This licence establishes legal restrictions; it does not technically prevent copying or downloading publicly accessible source code.
+
+## 6. Third-Party Components
+
+The Software may include or depend on third-party libraries, frameworks, fonts and other components.
+
+Those components remain governed by their respective copyright notices and licences. This proprietary licence does not override or restrict rights granted by the applicable third-party licences.
+
+Third-party licence and attribution requirements must be respected when using or distributing those components.
+
+## 7. Disclaimer of Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE ORIGINAL PROPRIETARY SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+## 8. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the Copyright Holder shall not be liable for indirect, incidental, special or consequential damages arising from the use of, inability to use, or distribution of the Software.
+
+This provision does not exclude liability that cannot legally be excluded under applicable law.
+
+## 9. Termination of Permission
+
+Any separate permission granted under a written agreement may be subject to termination according to that agreement and applicable law.
+
+Upon termination, the recipient must comply with the obligations specified in the applicable written agreement and applicable law.
+
+## 10. Governing Law and Jurisdiction
+
+The governing law and jurisdiction for this licence must be expressly finalized by the Copyright Holder following qualified legal review before publication.
+
+## 11. Contact and Permission Requests
+
+For licensing, commercial-use permissions, redistribution requests or other written authorizations, contact the Copyright Holder through the official contact details designated in the CoreStaff repository.
+
+---
+
+**Copyright (c) 2026 Thilipan VS. All rights reserved.**
+
+**STATUS: DRAFT — NOT YET APPROVED FOR FINAL PUBLICATION**

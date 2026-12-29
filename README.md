@@ -162,4 +162,4 @@ Local development defaults are **not** sufficient for public production or high-
 
 Copyright (c) 2026 Thilipan VS. All rights reserved.
 
-This project is **proprietary software** and is **not** licensed under an open-source licence. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for current draft terms and third-party notices (pending final owner/legal review).
+This project is **proprietary software** and is **not** licensed under an open-source licence. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for owner-approved proprietary terms and third-party notices (qualified legal review has not been performed and is recommended before commercial use).
